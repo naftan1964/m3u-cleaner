@@ -640,7 +640,40 @@ def main():
     if len(dead_entries) > 15:
       tg_lines.append(f"...и ещё {len(dead_entries) - 15} шт. (см. {DELETED_FILE})")
 
-  send_telegram_report("\n".join(tg_lines))
+  def send_telegram_report(text):
+  raw_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
+  raw_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
+
+  digits = "".join(c for c in raw_chat_id if c.isdigit() or c == "-")
+  token = raw_token.strip()
+  if " " in token:
+    for part in token.split():
+      if ":" in part:
+        token = part
+        break
+
+  if ":" not in token or not digits:
+    print("⚠️ Секреты TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID не заданы.")
+    return
+
+  host = ".".join(["api", "telegram", "org"])
+  api_url = f"https://{host}/bot{token}/sendMessage"
+  payload = urllib.parse.urlencode({
+      "chat_id": digits,
+      "text": text[:3800],
+  }).encode("utf-8")
+
+  try:
+    req = urllib.request.Request(api_url, data=payload, method="POST")
+    with urllib.request.urlopen(req, timeout=15) as resp:
+      print("📨 Ответ Telegram:", resp.read().decode("utf-8", errors="ignore"))
+  except Exception as e:
+    print(f"❌ Ошибка отправки в Telegram: {e}")
+
+
+if __name__ == "__main__":
+  main()
+
 
 
 
