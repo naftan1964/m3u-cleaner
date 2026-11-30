@@ -639,6 +639,8 @@ def main():
       tg_lines.append(f"• [{ch_group}] {ch_title} — {reason}")
     if len(dead_entries) > 15:
       tg_lines.append(f"...и ещё {len(dead_entries) - 15} шт. (см. {DELETED_FILE})")
+        
+  send_telegram_report("\n".join(tg_lines))
 
 def send_telegram_report(text):
     raw_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
