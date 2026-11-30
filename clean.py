@@ -553,7 +553,7 @@ def main():
         print(f"Проверено: {done_count}/{len(filtered_entries)}")
 
   alive_count = 0
-  fixed_count = 0
+  fixed_entries = []
   dead_entries = []
 
   with open(OUTPUT_FILE, "w", encoding="utf-8") as out:
@@ -563,7 +563,9 @@ def main():
         if status == "alive":
           alive_count += 1
         else:
-          fixed_count += 1
+          ch_title = extract_channel_name(header_lines, raw=True)
+          ch_group = extract_channel_group(header_lines)
+          fixed_entries.append((ch_group, ch_title, line_num, final_url, reason))
         for h in header_lines:
           out.write(h + "\n")
         out.write(final_url + "\n")
@@ -575,6 +577,17 @@ def main():
         )
 
   now_str = time.strftime("%Y-%m-%d %H:%M:%S UTC", time.gmtime())
+
+  # Сохраняем подробный список восстановленных каналов в restored.txt
+  with open("restored.txt", "w", encoding="utf-8") as rf:
+    rf.write(f"Отчёт восстановления от {now_str}\n")
+    rf.write(f"Итоговый файл: {OUTPUT_FILE} | Восстановлено каналов: {len(fixed_entries)}\n")
+    rf.write("=" * 60 + "\n\n")
+    for i, (ch_group, ch_title, line_num, new_url, reason) in enumerate(fixed_entries, 1):
+      rf.write(f"{i}. [{ch_group}] {ch_title} — Строка: ~{line_num}\n")
+      rf.write(f"   Детали: {reason}\n")
+      rf.write(f"   Новая ссылка: {new_url}\n\n")
+
   with open(DELETED_FILE, "w", encoding="utf-8") as df:
     df.write(f"Отчёт проверки от {now_str}\n")
     df.write(
@@ -599,60 +612,35 @@ def main():
   elapsed = round(time.time() - start_time, 1)
   print("\nГотово!")
   print(f"Рабочих изначально: {alive_count}")
-  print(f"Восстановлено через {KEYS_FILE}: {fixed_count}")
+  print(f"Восстановлено через {KEYS_FILE}: {len(fixed_entries)} (список в restored.txt)")
   print(f"Удалено нерабочих: {len(dead_entries)} (список в {DELETED_FILE})")
   print(f"Сохранено в {OUTPUT_FILE} за {elapsed} сек.")
 
   tg_lines = [
       f"🧹 ОТЧЁТ M3U CLEANER ({OUTPUT_FILE})",
       f"✅ Рабочих изначально: {alive_count}",
-      f"🔧 Восстановлено ключами: {fixed_count}",
+      f"🔧 Восстановлено ключами: {len(fixed_entries)}",
       f"❌ Удалено нерабочих: {len(dead_entries)}",
       f"⏱ Время проверки: {elapsed} сек.",
   ]
+
+  if fixed_entries:
+    tg_lines.append("")
+    tg_lines.append("🔧 Восстановленные каналы:")
+    for ch_group, ch_title, _, _, reason in fixed_entries[:15]:
+      tg_lines.append(f"• [{ch_group}] {ch_title} ({reason})")
+    if len(fixed_entries) > 15:
+      tg_lines.append(f"...и ещё {len(fixed_entries) - 15} шт. (весь список в restored.txt)")
+
   if dead_entries:
     tg_lines.append("")
     tg_lines.append("📋 Удалённые каналы:")
-    for ch_group, ch_title, _, _, reason, _ in dead_entries[:20]:
+    for ch_group, ch_title, _, _, reason, _ in dead_entries[:15]:
       tg_lines.append(f"• [{ch_group}] {ch_title} — {reason}")
-    if len(dead_entries) > 20:
-      tg_lines.append(f"...и ещё {len(dead_entries) - 20} шт. (см. {DELETED_FILE})")
+    if len(dead_entries) > 15:
+      tg_lines.append(f"...и ещё {len(dead_entries) - 15} шт. (см. {DELETED_FILE})")
 
   send_telegram_report("\n".join(tg_lines))
 
-
-def send_telegram_report(text):
-  raw_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
-  raw_chat_id = os.environ.get("TELEGRAM_CHAT_ID", "")
-
-  digits = "".join(c for c in raw_chat_id if c.isdigit() or c == "-")
-  token = raw_token.strip()
-  if " " in token:
-    for part in token.split():
-      if ":" in part:
-        token = part
-        break
-
-  if ":" not in token or not digits:
-    print("⚠️ Секреты TELEGRAM_BOT_TOKEN или TELEGRAM_CHAT_ID не заданы.")
-    return
-
-  tg_host = "api.telegram.org"
-  api_url = f"https://{tg_host}/bot{token}/sendMessage"
-  payload = urlencode({
-      "chat_id": digits,
-      "text": text[:3800],
-  }).encode("utf-8")
-
-  try:
-    req = urllib.request.Request(api_url, data=payload, method="POST")
-    with urllib.request.urlopen(req, timeout=15) as resp:
-      print("📨 Ответ Telegram:", resp.read().decode("utf-8", errors="ignore"))
-  except Exception as e:
-    print(f"❌ Ошибка отправки в Telegram: {e}")
-
-
-if __name__ == "__main__":
-  main()
 
 
