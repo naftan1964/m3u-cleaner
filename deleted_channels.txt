@@ -1,12 +1,4 @@
-Отчёт проверки от 2026-11-29 15:53:14 UTC
-Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 2
+Отчёт проверки от 2026-11-30 01:13:32 UTC
+Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 0
 ============================================================
-
-1. [SPORT 🏀] ТВ SPORT HD 🇷🇺 — Строка в файле: ~1163
-   Причина: HTTP ошибка 503
-   Ссылка: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
-
-2. [RELAX🏝️] Сити Эдем Meditation Music — Строка в файле: ~4881
-   Причина: ошибка сети / таймаут (timed out)
-   Ссылка: https://cityeden.catcast.tv/content/47410/index.m3u8
 
