@@ -1,12 +1,8 @@
-Отчёт проверки от 2026-12-02 01:13:11 UTC
-Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 2
+Отчёт проверки от 2026-12-03 01:09:19 UTC
+Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 1
 ============================================================
 
 1. [General✨] Россия 1 HD 🇺🇿(borman) — Строка в файле: ~40
    Причина: HTTP ошибка 404
    Ссылка: https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
-
-2. [RELAX🏝️] CineMan Relax 4K — Строка в файле: ~4884
-   Причина: HTTP ошибка 404
-   Ссылка: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDHWUBMVDBPFYZ/32226/index.m3u8
 
