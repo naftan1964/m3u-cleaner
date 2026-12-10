@@ -1,7 +1,7 @@
 #EXTM3U
 #EXTINF:0 group-title="General✨" tvg-id="711" tvg-logo="http://epg.one/img2/984.png" tvg-rec="0",Россия 1 HD 🇺🇿(borman)
 https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
+#EXTINF:0 group-title="Спорт✨" tvg-id="2250" tvg-logo="http://epg.one/img/2250.png" tvg-rec="7",Матч! Премьер🇩🇪 тест
+http://live.ru-tv.site/8023/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
 #EXTINF:-1 group-title="RELAX🏝️",Сити Эдем Meditation Music
 https://cityeden.catcast.tv/content/47410/index.m3u8
-#EXTINF:0 group-title="SEX🌸" tvg-id="3233" tvg-logo="http://epg.one/img2/3233.png" tvg-rec="0",Vivid TV Europe
-http://45.156.223.203/iptv/HSD8UEK6E2AENH/6264/index.m3u8
