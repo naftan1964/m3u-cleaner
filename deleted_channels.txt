@@ -1,5 +1,5 @@
-Отчёт проверки от 2026-12-10 01:16:53 UTC
-Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 3
+Отчёт проверки от 2026-12-11 01:13:15 UTC
+Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 4
 ============================================================
 
 1. [General✨] Россия 1 HD 🇺🇿(borman) — Строка в файле: ~40
@@ -11,6 +11,10 @@
    Ссылка: http://live.ru-tv.site/8023/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
 
 3. [RELAX🏝️] Сити Эдем Meditation Music — Строка в файле: ~4881
-   Причина: ошибка сети / таймаут (timed out)
+   Причина: HTTP ошибка 503
    Ссылка: https://cityeden.catcast.tv/content/47410/index.m3u8
+
+4. [RELAX🏝️] CineMan Relax 4K — Строка в файле: ~4884
+   Причина: HTTP ошибка 404
+   Ссылка: http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDHWUBMVDBPFYZ/32226/index.m3u8
 
