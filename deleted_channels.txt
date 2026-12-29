@@ -1,16 +1,44 @@
-Отчёт проверки от 2026-12-28 01:08:58 UTC
-Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 3
+Отчёт проверки от 2026-12-29 01:10:04 UTC
+Итоговый файл: cleaned_playlist.m3u | Удалено каналов: 10
 ============================================================
 
-1. [General✨] Россия 1 HD 🇺🇿(borman) — Строка в файле: ~40
+1. [General✨] НТВ HD 🇷🇺(borman) — Строка в файле: ~4
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=igQsAY6jjMrZlDidg-nMDA&e=2069285048&scheme=https
+
+2. [General✨] НТВ HD 🇷🇺 — Строка в файле: ~10
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=N0-bW3tTXMTHsvfw7DOgug&e=2094297252&scheme=https
+
+3. [General✨] Россия 1 HD 🇺🇿(borman) — Строка в файле: ~40
    Причина: HTTP ошибка 404
    Ссылка: https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
 
-2. [Спорт✨] Матч! Премьер🇩🇪 тест — Строка в файле: ~1322
+4. [General✨] Первый канал HD 🇷🇺 (borman) — Строка в файле: ~107
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=e_zItsSCacnAOVzjWHK0nw&e=2094556527&scheme=https
+
+5. [General✨] Звезда Плюс HD 🇷🇺(borman) — Строка в файле: ~164
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v2a1/mono.ts.m3u8
+
+6. [General✨] Звезда Плюс HD 🇷🇺(GitHub) — Строка в файле: ~170
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
+
+7. [General✨] Звезда HD🇷🇺(borman) — Строка в файле: ~188
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=hXjqQZCnC74PCA0_2_CX-A&e=2066519791&scheme=https
+
+8. [SPORT 🏀] ТВ SPORT HD 🇷🇺 — Строка в файле: ~1163
+   Причина: ошибка сети / таймаут (timed out)
+   Ссылка: http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
+
+9. [Спорт✨] Матч! Премьер🇩🇪 тест — Строка в файле: ~1322
    Причина: HTTP ошибка 403
    Ссылка: http://live.ru-tv.site/8023/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
 
-3. [RELAX🏝️] Сити Эдем Meditation Music — Строка в файле: ~4881
+10. [RELAX🏝️] Сити Эдем Meditation Music — Строка в файле: ~4881
    Причина: HTTP ошибка 503
    Ссылка: https://cityeden.catcast.tv/content/47410/index.m3u8
 
