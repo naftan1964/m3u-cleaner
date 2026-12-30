@@ -1,21 +1,6 @@
 #EXTM3U
-#EXTM3U url-tvg="http://epg.one/epg2.xml.gz"
-#EXTINF:0 group-title="General✨" tvg-id="162" tvg-logo="http://epg.one/img2/2001.png" tvg-rec="3",НТВ HD 🇷🇺(borman)
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=igQsAY6jjMrZlDidg-nMDA&e=2069285048&scheme=https
-#EXTINF:0 group-title="General✨" tvg-id="162" tvg-logo="http://epg.one/img2/2001.png" tvg-rec="3",НТВ HD 🇷🇺
-https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=N0-bW3tTXMTHsvfw7DOgug&e=2094297252&scheme=https
 #EXTINF:0 group-title="General✨" tvg-id="711" tvg-logo="http://epg.one/img2/984.png" tvg-rec="0",Россия 1 HD 🇺🇿(borman)
 https://stream8.cinerama.uz/1020/tracks-v1a1/mono.m3u8
-#EXTINF:0 group-title="General✨" tvg-id="146" tvg-logo="http://epg.one/img2/983.png" tvg-rec="7",Первый канал HD 🇷🇺 (borman)
-https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=e_zItsSCacnAOVzjWHK0nw&e=2094556527&scheme=https
-#EXTINF:0 group-title="General✨" tvg-id="4661" tvg-logo="http://epg.one/img2/4661.png" tvg-rec="0",Звезда Плюс HD 🇷🇺(borman)
-http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v2a1/mono.ts.m3u8
-#EXTINF:0 group-title="General✨" tvg-id="4661" tvg-logo="http://epg.one/img2/4661.png" tvg-rec="0",Звезда Плюс HD 🇷🇺(GitHub)
-http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/tracks-v1a1/mono.ts.m3u8
-#EXTINF:0 group-title="General✨" tvg-id="405" tvg-logo="http://epg.one/img2/405.png" tvg-rec="0",Звезда HD🇷🇺(borman)
-https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=hXjqQZCnC74PCA0_2_CX-A&e=2066519791&scheme=https
-#EXTINF:0 group-title="SPORT 🏀" tvg-id="4678" tvg-logo="http://epg.one/img2/4678.png" tvg-rec="7",ТВ SPORT HD 🇷🇺
-http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="Спорт✨" tvg-id="2250" tvg-logo="http://epg.one/img/2250.png" tvg-rec="7",Матч! Премьер🇩🇪 тест
 http://live.ru-tv.site/8023/video.m3u8?token=49a9134cba58721c9c4d7dd48b009eaf
 #EXTINF:-1 group-title="RELAX🏝️",Сити Эдем Meditation Music
