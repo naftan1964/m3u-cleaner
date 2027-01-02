@@ -767,6 +767,8 @@ http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/10058/index.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/5PEDN3VA439B8KTVXUL7LXBR/10057/index.m3u8
 #EXTINF:0 group-title="SPORT 🏀" tvg-id="4678" tvg-logo="http://epg.one/img2/4678.png" tvg-rec="7",ТВ SPORT HD 🇨🇿
 http://foenian.otttv.pw/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/10057/index.m3u8
+#EXTINF:0 group-title="SPORT 🏀" tvg-id="4678" tvg-logo="http://epg.one/img2/4678.png" tvg-rec="7",ТВ SPORT HD 🇷🇺
+http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:0 group-title="SPORT 🏀" tvg-id="2541" tvg-logo="http://epg.one/img2/2541.png" tvg-rec="3",SPORT 5 HD BY 🇪🇸
 http://116943ab.amazzin.pw/iptv/2C38T4Y5MFA9ANEFRDS8QM8H/2177/index.m3u8
 #EXTINF:0 group-title="SPORT 🏀" tvg-id="2541" tvg-logo="http://epg.one/img2/2541.png" tvg-rec="3",SPORT 5 HD BY🇨🇿
@@ -3223,8 +3225,10 @@ http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Y64FMSPU68BNV2/5045/inde
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/BUYS9YTNABMC25/2010/index.m3u8
 #EXTINF:0 group-title="SCIENCE 💥" tvg-id="2418" tvg-logo="http://epg.one/img2/2418.png" tvg-rec="7",Тайны Галактики 🇳🇱
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/Z9LPP8ZWL9WCSR/2010/index.m3u8
+#EXTINF:-1 group-title="RELAX🏝️",Сити Эдем Meditation Music
+https://cityeden.catcast.tv/content/47410/index.m3u8
 #EXTINF:0 group-title="RELAX🏝️" tvg-id="93260" tvg-logo="http://epg.one/img2/93260.png" tvg-rec="0",CineMan Relax 4K
-http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/ERBKZ3RFUNY54C/32226/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/DDHWUBMVDBPFYZ/32226/index.m3u8
 #EXTINF:-1 group-title="RELAX🏝️" tvg-logo="https://i.imgur.com/LMHrQJu.png",Better Life Nature Channel
 https://tgn.bozztv.com/betterlife/betternature/betternature/index.m3u8
 #EXTINF:-1 group-title="RELAX🏝️" tvg-logo="https://avatars.mds.yandex.net/get-pdb/3946622/f25f8a24-de20-4c9e-8f05-98db50810075/orig",WORLD HD
